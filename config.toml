@@ -1,8 +1,8 @@
 [solution]
 name = "ipnon-gdn-decode-v1"
-definition = "gdn_decode_qk4_v8_d128_k_last"
+definition = "gdn_decode_qk16_v32_d128_k_last"
 author = "Ipnon"
 
 [build]
-language = "triton"
+language = "cuda"
 entry_point = "kernel"
